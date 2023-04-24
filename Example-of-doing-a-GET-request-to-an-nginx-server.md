@@ -1,24 +1,3 @@
-dfranke@vm-ubuntu:/$ telnet localhost 80
-Trying 127.0.0.1...
-Connected to localhost.
-Escape character is '^]'.
-GET / HTTP/1.1          
-Host: localhost
-
-HTTP/1.1 403 Forbidden
-Server: nginx/1.18.0 (Ubuntu)
-Date: Mon, 24 Apr 2023 13:39:38 GMT
-Content-Type: text/html
-Content-Length: 162
-Connection: keep-alive
-
-<html>
-<head><title>403 Forbidden</title></head>
-<body>
-<center><h1>403 Forbidden</h1></center>
-<hr><center>nginx/1.18.0 (Ubuntu)</center>
-</body>
-</html>
 GET /test.txt HTTP/1.1
 Host: localhost
 
