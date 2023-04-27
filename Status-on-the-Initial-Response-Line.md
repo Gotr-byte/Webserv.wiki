@@ -1,5 +1,6 @@
 The status code is a three-digit integer, and the first digit identifies the general category of response:
 
+
 1xx indicates an informational message only
 
 2xx indicates success of some kind
