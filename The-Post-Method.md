@@ -29,3 +29,20 @@
   
  home=Cosby&favorite+flavor=flies
  </pre></blockquote>
+
+<p>You can use a POST request to send whatever data you want, not just
+
+ form submissions.  Just make sure the sender and the receiving program
+ agree on the format.
+ 
+ <p>The GET method can also be used to submit forms.  The form data is
+ <a href="http_footnotes.html#urlencoding">URL-encoded</a>
+ and appended to the request URI.  Here are
+ <a href="http_footnotes.html#getsubmit">more details</a>.
+  
+ <p>If you're writing HTTP servers that support CGI scripts, you should
+ read the
+ <a href= "http://hoohoo.ncsa.uiuc.edu/cgi/">NCSA's CGI definition</a>
+ if you haven't already, especially which
+ <a href="http://hoohoo.ncsa.uiuc.edu/cgi/env.html">environment variables</a>
+ you need to pass to the scripts.
