@@ -42,7 +42,7 @@
   
  <p>If you're writing HTTP servers that support CGI scripts, you should
  read the
- <a href= "http://hoohoo.ncsa.uiuc.edu/cgi/">NCSA's CGI definition</a>
+ <a href= "https://archive.is/WnRcd">NCSA's CGI definition</a>
  if you haven't already, especially which
- <a href="http://hoohoo.ncsa.uiuc.edu/cgi/env.html">environment variables</a>
+ <a href="https://archive.is/wKwMR">environment variables</a>
  you need to pass to the scripts.
