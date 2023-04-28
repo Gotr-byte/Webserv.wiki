@@ -18,17 +18,27 @@ server {
 }
 </pre>
 
-<p>* host:port: Host/Port of the server
-<p>* server_name: Name of the server
-<p>* error_page: Directory that contains the default error html pages
-<p>* limit_body_size: Limits the size of the client request body (100 bytes in my example). 
-If a client sends a request with a request body size that exceeds the configured limit, the server will return an HTTP 413 "Request Entity Too Large" error response. 
-It is important to limit the client body size because accepting large request bodies can consume a lot of server resources, which can lead to denial-of-service attacks or server crashes. 
-<p>* allowed_methods: States the global request methods for this server
-<p>* location: The location block sets the folder of our webserver the client will see if he enters a path in request in my example the request "GET test_server/ HTTP/1.1" will expose the folder stated as root "./www/html/" to the client. It possible to set http methods just for a certain location.
-<p>* root: sets the root directory of the location to a directory of the webserver
-<p>* index: Is the file that is shown if the client requests a directory
-<p>* autoindex: If set "on" and no index file is in the requested directory, the webserver will generate a site with the folder structure of the directory the client requested like the following example.
-If autoindex is set "off" the webserver will return a "403 Forbidden" error if the user requests a directory without specifying a file name.
+<p><b>host:port:</b><br>
+* Host/Port of the server
+<p><b>server_name:</b><br>
+* Name of the server
+<p><b>error_page:</b><br>
+* Directory that contains the default error html pages
+<p><b>limit_body_size:</b><br>
+* Limits the size of the client request body (100 bytes in my example).<br>
+* If a client sends a request with a request body size that exceeds the configured limit, the server will return an HTTP 413 "Request Entity Too Large" error response.<br>
+* It is important to limit the client body size because accepting large request bodies can consume a lot of server resources, which can lead to denial-of-service attacks or server crashes. 
+<p><b>allowed_methods:</b><br>
+* States the global request methods for this server
+<p><b>location:</b><br>
+* The location block sets the folder of our webserver the client will see if he enters a path in request in my example the request "GET test_server/ HTTP/1.1" will expose the folder stated as root "./www/html/" to the client.<br>
+* It possible to set http methods just for a certain location.
+<p><b>root:</b><br>
+* sets the root directory of the location to a directory of the webserver
+<p><b>index:</b><br>
+* Is the file that is shown if the client requests a directory
+<p><b>autoindex:</b><br>
+* If set "on" and no index file is in the requested directory, the webserver will generate a site with the folder structure of the directory the client requested like the following example.<br>
+* If autoindex is set "off" the webserver will return a "403 Forbidden" error if the user requests a directory without specifying a file name.
 <p>!https://www.oreilly.com/api/v2/epubs/9781788623551/files/assets/f6759ae6-135f-4442-9259-c1e97e3d3143.png!
 
