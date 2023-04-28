@@ -17,3 +17,14 @@ server {
     }
 }
 </pre>
+
+* host:port: Host/Port of the server
+* server_name: Name of the server
+* error_page: Directory that contains the default error html pages
+* limit_body_size: Limits the size of the client request body (100 bytes in my example)
+* allowed_methods: States the global request methods for this server
+* location: The location block sets the folder of our webserver the client will see if he enters a path in request in my example the request GET test_server/ HTTP/1.1 will give expose the folder stated as root ./www/html/ to the client. It possible to set http methods just for a certain location.
+* index: Is the file that is shown if the client requests a directory
+* autoindex: If turned on and no index file is in the requested directory, the webserver will generate a site with the folder structure of the directory he requested like in the following example
+!https://www.oreilly.com/api/v2/epubs/9781788623551/files/assets/f6759ae6-135f-4442-9259-c1e97e3d3143.png!
+
